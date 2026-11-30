@@ -1,26 +1,26 @@
-# PEAD research (14135 results, 2020-11-13 to 2026-11-20; filters tested: 38)
+# PEAD research (17645 results, 2020-11-13 to 2026-11-30; filters tested: 38)
 
-Search period (TRAIN): up to 2025-12-12 (7781 results). Unseen period (TEST): after it (6354 results).
+Search period (TRAIN): up to 2025-12-15 (9715 results). Unseen period (TEST): after it (7930 results).
 Returns are from the close of the first session after the result. Excess = minus the Nifty over the same days. Alpha = minus the average of all results in the same month.
 
 ## 1. The starting point: every result
 
 | Period | Results | 20d excess avg | 20d median | Up vs Nifty | 60d excess avg |
 |---|---|---|---|---|---|
-| All | 12929 | -1.01% | -2.50% | 39.0% | -1.98% |
-| TRAIN | 7781 | -1.60% | -3.07% | 36.8% | -4.77% |
-| TEST | 5148 | -0.13% | -1.64% | 42.5% | +3.06% |
+| All | 16168 | -1.14% | -2.55% | 39.0% | -2.12% |
+| TRAIN | 9715 | -1.72% | -3.12% | 36.7% | -4.93% |
+| TEST | 6453 | -0.27% | -1.68% | 42.4% | +2.91% |
 
 A negative start means that buying any result lost to the Nifty, so a filter has to rescue it, not just add to it.
 
 | Year | Results | 20d excess avg | median |
 |---|---|---|---|
-| 2021 | 49 | +9.19% | +1.87% |
-| 2022 | 61 | -0.51% | -2.42% |
-| 2023 | 75 | +4.32% | +1.01% |
-| 2024 | 1755 | +4.32% | +1.55% |
-| 2025 | 5976 | -3.52% | -4.43% |
-| 2026 | 6216 | -0.08% | -1.59% |
+| 2021 | 57 | +9.40% | +2.19% |
+| 2022 | 87 | +0.14% | -1.84% |
+| 2023 | 102 | +3.31% | +0.78% |
+| 2024 | 2143 | +4.15% | +1.57% |
+| 2025 | 7458 | -3.62% | -4.50% |
+| 2026 | 7795 | -0.21% | -1.65% |
 
 ## 2. One filter at a time (which numbers carry information?)
 
@@ -28,85 +28,84 @@ Rank correlation (IC) of each filter with the 20-day alpha, and the average alph
 
 | Filter | IC | z | Years same sign | Lowest fifth ... highest fifth (avg 20d alpha %) |
 |---|---|---|---|---|
-| price | +0.102 | +11.6 | 2/3 | -0.9 / -0.7 / +0.4 / +0.5 / +0.6 |
-| daily turnover Rs crore | +0.101 | +11.5 | 2/3 | -0.6 / -0.6 / -0.3 / +0.3 / +1.1 |
-| positive growth items (of 6) | +0.100 | +11.3 | 3/3 | -1.1 / -0.4 / -0.2 / +0.8 / +2.0 |
-| quarters of profit growth in a row | +0.096 | +11.0 | 3/3 | -0.6 / +0.8 / +1.2 |
-| distance from 52-week high % | +0.090 | +10.3 | 3/3 | -1.0 / -0.7 / -0.5 / +0.5 / +1.7 |
-| PEAD score | +0.085 | +9.7 | 3/3 | -1.2 / -0.9 / -0.0 / +0.2 / +2.0 |
-| worst profit YoY, last 4 qtrs | +0.084 | +9.5 | 3/3 | -0.9 / -0.0 / +0.7 / +1.1 |
-| average YoY growth % | +0.083 | +9.5 | 3/3 | -1.6 / -0.8 / +0.1 / +1.0 / +1.2 |
-| profit YoY % | +0.083 | +9.4 | 3/3 | -1.5 / -1.0 / +0.3 / +1.1 / +1.0 |
-| net margin % | +0.084 | +9.4 | 3/3 | -1.1 / -0.4 / -0.1 / +0.6 / +0.9 |
-| quarters of sales growth in a row | +0.080 | +9.1 | 3/3 | -0.7 / +0.9 / +0.5 / +0.5 |
-| operating margin % | +0.080 | +9.1 | 3/3 | -0.7 / -0.7 / -0.1 / +0.6 / +0.8 |
-| daily volatility % | -0.074 | -8.4 | 2/3 | -0.1 / +0.1 / +0.3 / +0.3 / -0.7 |
-| sales YoY % | +0.073 | +8.3 | 3/3 | -1.4 / -0.5 / -0.2 / +0.8 / +1.2 |
-| acceleration | +0.070 | +8.0 | 2/3 | -0.5 / -0.9 / +0.4 / +0.2 / +0.8 |
-| growth-to-PE | +0.073 | +7.9 | 3/3 | -1.1 / +0.2 / +1.3 / +1.2 |
-| 12-month return before result | +0.071 | +7.8 | 3/3 | -1.3 / -0.8 / +0.0 / +0.4 / +1.6 |
-| avg profit YoY, last 4 qtrs | +0.059 | +6.7 | 3/3 | -1.4 / -0.7 / +0.7 / +0.7 / +0.7 |
-| % above 200-day average | +0.056 | +6.2 | 3/3 | -0.8 / -0.8 / -0.3 / +0.1 / +1.5 |
-| 6-month strength vs Nifty | +0.052 | +5.8 | 3/3 | -0.6 / -0.6 / -0.5 / +0.1 / +1.5 |
+| daily turnover Rs crore | +0.107 | +13.6 | 2/5 | -0.8 / -0.5 / -0.3 / +0.3 / +1.1 |
+| price | +0.106 | +13.5 | 2/5 | -1.0 / -0.7 / +0.5 / +0.6 / +0.6 |
+| positive growth items (of 6) | +0.097 | +12.3 | 4/5 | -1.1 / -0.3 / -0.2 / +1.0 / +1.8 |
+| distance from 52-week high % | +0.091 | +11.5 | 4/5 | -1.1 / -0.7 / -0.5 / +0.5 / +1.6 |
+| quarters of profit growth in a row | +0.087 | +11.1 | 4/5 | -0.5 / +0.8 / +1.1 |
+| quarters of sales growth in a row | +0.080 | +10.2 | 3/5 | -0.7 / +0.8 / +0.6 / +0.6 |
+| net margin % | +0.080 | +10.1 | 3/5 | -1.1 / -0.5 / +0.1 / +0.7 / +0.7 |
+| daily volatility % | -0.079 | -10.0 | 3/5 | +0.1 / +0.1 / +0.3 / +0.1 / -0.7 |
+| worst profit YoY, last 4 qtrs | +0.078 | +9.9 | 4/5 | -0.9 / +0.0 / +0.6 / +1.1 |
+| PEAD score | +0.078 | +9.9 | 3/5 | -1.2 / -0.8 / -0.1 / +0.1 / +1.9 |
+| profit YoY % | +0.076 | +9.7 | 5/5 | -1.6 / -0.7 / +0.2 / +1.0 / +0.9 |
+| average YoY growth % | +0.075 | +9.5 | 5/5 | -1.5 / -0.6 / +0.0 / +1.0 / +1.0 |
+| operating margin % | +0.071 | +9.0 | 3/5 | -0.7 / -0.5 / -0.1 / +0.7 / +0.6 |
+| 12-month return before result | +0.071 | +8.7 | 3/4 | -1.3 / -0.7 / -0.0 / +0.6 / +1.4 |
+| sales YoY % | +0.069 | +8.7 | 5/5 | -1.3 / -0.4 / -0.1 / +0.7 / +1.1 |
+| acceleration | +0.065 | +8.3 | 2/5 | -0.5 / -0.8 / +0.3 / +0.2 / +0.8 |
+| growth-to-PE | +0.063 | +7.5 | 3/4 | -1.0 / +0.2 / +1.0 / +1.2 |
+| first-day reaction % | -0.053 | -6.7 | 2/5 | -0.3 / +0.3 / +0.2 / -0.2 / -0.0 |
+| avg profit YoY, last 4 qtrs | +0.051 | +6.5 | 4/5 | -1.4 / -0.6 / +0.6 / +0.7 / +0.6 |
+| % above 200-day average | +0.052 | +6.5 | 4/4 | -0.8 / -0.6 / -0.4 / +0.1 / +1.4 |
 
 ## 3. Best combinations found on TRAIN, judged on unseen TEST
 
 | Rule (all must be true) | TRAIN n | TRAIN 20d excess | TEST n | TEST 20d excess | TEST alpha | TEST up vs Nifty | TEST median | Years positive |
 |---|---|---|---|---|---|---|---|---|
-| positive growth items (of 6) at least 3 AND quarters of sales growth in a row at least 2 AND daily turnover Rs crore at least 33.76 AND daily volatility % at most 2.126 | 365 | -0.4% | 310 | +0.4% | +0.5% | 49% | -0.1% | 2/3 |
-| quarters of sales growth in a row at least 2 AND avg profit YoY, last 4 qtrs at most 34.55 AND daily turnover Rs crore at least 33.76 | 513 | -0.6% | 405 | +0.7% | +0.7% | 49% | -0.2% | 2/3 |
-| P/E vs own history at least 0.743 AND daily turnover Rs crore at least 33.76 AND daily volatility % at most 2.126 | 323 | -1.0% | 329 | +0.7% | +0.7% | 48% | -0.2% | 1/2 |
-| quarters of sales growth in a row at least 3 AND daily turnover Rs crore at least 33.76 | 557 | -0.0% | 674 | +0.9% | +1.1% | 50% | -0.2% | 1/3 |
-| price at least 141 AND positive growth items (of 6) at least 5 | 1683 | +0.1% | 1243 | +1.9% | +2.1% | 51% | +0.2% | 3/5 |
-| positive growth items (of 6) at least 5 AND % above 200-day average at least -10.1 | 1625 | +0.5% | 1159 | +1.9% | +2.3% | 49% | -0.1% | 4/5 |
-| daily turnover Rs crore at least 11.29 AND Nifty % above 200-day average at most 2.282 | 936 | -1.3% | 1592 | +0.9% | +1.0% | 47% | -0.6% | 2/3 |
-| 12-month return before result at most 15.13 AND daily turnover Rs crore at least 33.76 | 743 | -1.1% | 511 | +0.3% | +0.5% | 44% | -1.2% | 2/3 |
-| positive growth items (of 6) at least 4 AND daily turnover Rs crore at least 11.29 | 1556 | -0.3% | 1116 | +1.4% | +1.7% | 51% | +0.1% | 2/4 |
-| net margin % at least 10.17 AND quarters of sales growth in a row at least 2 | 1385 | -1.3% | 1271 | +0.7% | +0.9% | 46% | -0.8% | 4/6 |
-| net margin % at least 6.557 AND Nifty % above 200-day average at most 2.282 | 1314 | -1.2% | 2405 | +0.6% | +0.6% | 46% | -0.9% | 2/5 |
-| PEAD score at least 49.8 AND 12-month return before result at least 39.93 | 424 | +4.2% | 275 | +5.0% | +5.3% | 57% | +2.8% | 3/3 |
-| Nifty 3-month return at least -2.422 AND Nifty % above 200-day average at most 2.282 | 1436 | +1.2% | 2413 | +0.1% | +0.3% | 42% | -1.5% | 2/3 |
-| distance from 52-week high % at least -12.93 | 1557 | +0.8% | 1167 | +1.7% | +1.8% | 49% | -0.2% | 4/6 |
-| operating margin % at least 15.97 | 2724 | -0.9% | 1905 | +0.6% | +0.7% | 45% | -0.9% | 4/6 |
+| quarters of sales growth in a row at least 2 AND 12-month return before result at least -28.72 AND daily turnover Rs crore at least 10.82 AND daily volatility % at most 2.797 | 1161 | -1.0% | 1105 | +0.8% | +1.1% | 50% | -0.1% | 3/4 |
+| quarters of sales growth in a row at least 2 AND avg profit YoY, last 4 qtrs at most 85.98 AND run-up in the 20 days before at least -9.883 AND daily turnover Rs crore at least 33.09 | 748 | +0.1% | 716 | +0.4% | +0.8% | 50% | -0.1% | 1/3 |
+| P/E vs own history at least 0.743 AND daily turnover Rs crore at least 33.09 AND daily volatility % at most 2.123 | 415 | -0.8% | 445 | +0.4% | +0.8% | 50% | -0.0% | 1/2 |
+| 12-month return before result at most 14.09 AND daily turnover Rs crore at least 33.09 AND daily volatility % at most 2.123 | 585 | -0.7% | 371 | -0.1% | +0.8% | 46% | -0.8% | 1/3 |
+| quarters of sales growth in a row at least 3 AND daily turnover Rs crore at least 33.09 | 710 | -0.0% | 903 | +0.6% | +1.1% | 50% | -0.0% | 1/3 |
+| daily turnover Rs crore at least 10.82 AND Nifty % above 200-day average at most 2.252 | 1157 | -1.3% | 2042 | +0.8% | +1.0% | 48% | -0.5% | 2/3 |
+| price at least 139.4 AND positive growth items (of 6) at least 5 | 2085 | -0.0% | 1539 | +1.9% | +2.2% | 51% | +0.2% | 3/5 |
+| quarters of profit growth in a row at least 2 AND daily turnover Rs crore at least 33.09 | 798 | -1.4% | 713 | +1.2% | +1.6% | 52% | +0.4% | 2/3 |
+| P/E vs own history at least 0.955 AND daily turnover Rs crore at least 33.09 | 356 | -0.7% | 501 | +0.2% | +0.3% | 49% | -0.5% | 1/3 |
+| P/E vs own history at most 1.062 AND daily turnover Rs crore at least 33.09 | 426 | -1.3% | 743 | +0.6% | +1.1% | 48% | -0.5% | 1/2 |
+| distance from 52-week high % at least -13.11 | 1943 | +0.5% | 1480 | +1.7% | +1.8% | 50% | +0.1% | 5/6 |
+| PEAD score at least 50 | 1959 | -0.4% | 1862 | +1.3% | +1.7% | 48% | -0.6% | 5/6 |
+| net margin % at least 10.25 | 3349 | -0.9% | 2306 | +0.3% | +0.5% | 46% | -1.0% | 4/6 |
+| operating margin % at least 16.05 | 3400 | -1.1% | 2371 | +0.5% | +0.7% | 45% | -1.0% | 5/6 |
 
-Shrinkage check: these 15 rules averaged +2.19% alpha on TRAIN and +1.36% on TEST. The second number is what to expect going forward; the gap is luck the search picked up.
+Shrinkage check: these 14 rules averaged +2.14% alpha on TRAIN and +1.11% on TEST. The second number is what to expect going forward; the gap is luck the search picked up.
 
 ## 4. Ideas you asked about, tested as written (fixed thresholds, nothing tuned)
 
 | Idea | All n | 20d excess | Alpha | Up vs Nifty | Median | TEST n | TEST 20d excess | NSE-dated n | NSE-dated 20d excess |
 |---|---|---|---|---|---|---|---|---|---|
-| Your original combo: Excellent + volume 2x + positive reaction | 375 | +1.5% | +2.5% | 44% | -1.8% | 221 | +3.0% | 40 | +1.0% |
-| Score 55+ and first-day reaction 5%+ | 1250 | +2.0% | +2.9% | 47% | -0.9% | 687 | +2.8% | 144 | +4.4% |
-| Score 55+ and low volume surge (under 2x) | 272 | +2.0% | +2.5% | 47% | -2.0% | 19 | +5.6% | 249 | +1.8% |
-| Growth at a fair price: score 55+, forward P/E 20 or less | 1571 | +1.0% | +1.7% | 45% | -1.4% | 840 | +1.6% | 277 | +2.5% |
-| Cheap and growing: score 55+, growth-to-PE 1.2+ | 2140 | +0.8% | +1.8% | 45% | -1.5% | 1095 | +1.6% | 398 | +2.1% |
-| Momentum: score 55+, 6-month return 20%+, within 15% of 52-week high | 514 | +3.5% | +4.1% | 54% | +1.8% | 261 | +3.8% | 105 | +7.7% |
-| Durable: score 55+, profit grew 4+ quarters in a row, 5+ of 6 items positive | 456 | +1.1% | +2.6% | 48% | -0.7% | 313 | +1.9% | 5 | - |
-| Beaten-down turnaround: score 55+, 6-month return under 0 | 1106 | -0.2% | +1.0% | 42% | -1.9% | 595 | +0.7% | 173 | -2.6% |
-| Liquid only: score 55+, reaction 3%+, turnover Rs 2 crore a day or more | 903 | +2.7% | +3.7% | 50% | +0.1% | 493 | +3.7% | 116 | +4.1% |
+| Your original combo: Excellent + volume 2x + positive reaction | 473 | +1.8% | +2.9% | 43% | -1.9% | 271 | +3.9% | 48 | +1.2% |
+| Score 55+ and first-day reaction 5%+ | 1579 | +2.0% | +2.9% | 47% | -1.1% | 860 | +3.0% | 178 | +4.0% |
+| Score 55+ and low volume surge (under 2x) | 341 | +1.3% | +1.8% | 45% | -2.4% | 20 | +5.9% | 315 | +1.1% |
+| Growth at a fair price: score 55+, forward P/E 20 or less | 1990 | +0.9% | +1.8% | 44% | -1.6% | 1052 | +1.7% | 353 | +1.8% |
+| Cheap and growing: score 55+, growth-to-PE 1.2+ | 2703 | +0.6% | +1.7% | 44% | -1.8% | 1363 | +1.7% | 507 | +1.2% |
+| Momentum: score 55+, 6-month return 20%+, within 15% of 52-week high | 625 | +3.3% | +3.9% | 53% | +1.6% | 316 | +4.3% | 130 | +5.9% |
+| Durable: score 55+, profit grew 4+ quarters in a row, 5+ of 6 items positive | 588 | +1.1% | +2.7% | 48% | -1.0% | 399 | +2.2% | 7 | - |
+| Beaten-down turnaround: score 55+, 6-month return under 0 | 1427 | -0.3% | +1.0% | 41% | -2.1% | 751 | +0.8% | 220 | -3.2% |
+| Liquid only: score 55+, reaction 3%+, turnover Rs 2 crore a day or more | 1124 | +2.6% | +3.6% | 50% | +0.0% | 599 | +3.6% | 148 | +3.2% |
 
 ## 5. How the best rule behaves as a trade
 
-Rule: **price at least 141 AND positive growth items (of 6) at least 5**
+Rule: **quarters of sales growth in a row at least 2 AND avg profit YoY, last 4 qtrs at most 85.98 AND run-up in the 20 days before at least -9.883 AND daily turnover Rs crore at least 33.09**
 
 | Hold for | Trades | Avg return | Avg vs Nifty | Median vs Nifty | Up vs Nifty |
 |---|---|---|---|---|---|
-| 5 days | 3160 | -0.24% | -0.41% | -0.96% | 43% |
-| 10 days | 3064 | -0.11% | -0.14% | -1.09% | 44% |
-| 20 days | 2926 | +0.58% | +0.88% | -0.93% | 46% |
-| 40 days | 2872 | +0.37% | +1.24% | -0.47% | 48% |
-| 60 days | 2770 | +0.60% | +0.80% | -1.71% | 45% |
+| 5 days | 1589 | -0.47% | -0.62% | -0.64% | 43% |
+| 10 days | 1542 | -0.30% | -0.38% | -0.77% | 44% |
+| 20 days | 1464 | -0.12% | +0.22% | -0.65% | 46% |
+| 40 days | 1414 | -0.17% | +0.59% | -0.37% | 49% |
+| 60 days | 1344 | +0.80% | +0.46% | -1.15% | 46% |
 
 | Exit rule (close-based stop) | Trades | Avg return | Median | Winners |
 |---|---|---|---|---|
-| stop 8% / 20 days | 2926 | +0.49% | -2.41% | 42% |
-| stop 12% / 20 days | 2926 | +0.47% | -1.34% | 44% |
-| stop 8% / 60 days | 2770 | -0.79% | -8.34% | 30% |
-| stop 12% / 60 days | 2770 | -0.89% | -8.32% | 37% |
+| stop 8% / 20 days | 1464 | -0.48% | -1.75% | 42% |
+| stop 12% / 20 days | 1464 | -0.34% | -1.10% | 45% |
+| stop 8% / 60 days | 1347 | -0.76% | -8.12% | 35% |
+| stop 12% / 60 days | 1347 | -0.49% | -3.14% | 43% |
 
-Typical worst dip inside the first 20 days: median -5.8%, 1 trade in 4 dipped -10.6% or worse.
+Typical worst dip inside the first 20 days: median -4.8%, 1 trade in 4 dipped -8.5% or worse.
 
-Frequency: about 541 qualifying results a year across the whole universe. Median daily turnover of these stocks: Rs 14.2 crore.
+Frequency: about 271 qualifying results a year across the whole universe. Median daily turnover of these stocks: Rs 103.7 crore.
 
 ## How to read this honestly
 
